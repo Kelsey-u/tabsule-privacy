@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tabsule — Privacy Policy / 隐私政策</title>
+    <meta
+      name="description"
+      content="Privacy Policy for Tabsule — 100% local-first browser tab & session manager. Zero servers, zero tracking, zero data collection."
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f4f8f7;
+        --surface: #ffffff;
+        --border: #dce8e6;
+        --text: #0f172a;
+        --muted: #4b6360;
+        --brand: #0d877c;
+        --brand-soft: #ecfdf5;
+        --brand-border: #a7f3d0;
+        --code-bg: #eef5f4;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #071414;
+          --surface: #0d1f1e;
+          --border: #183533;
+          --text: #edf7f6;
+          --muted: #93b0ad;
+          --brand: #2dd4bf;
+          --brand-soft: rgba(13, 148, 136, 0.16);
+          --brand-border: rgba(45, 212, 191, 0.35);
+          --code-bg: #122927;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 32px 16px 64px;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+          "Microsoft YaHei", Inter, system-ui, sans-serif;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .container {
+        max-width: 780px;
+        margin: 0 auto;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 36px 32px;
+        box-shadow: 0 8px 30px rgba(7, 20, 20, 0.06);
+      }
+
+      @media (max-width: 600px) {
+        .container {
+          padding: 24px 20px;
+        }
+      }
+
+      .header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 4px 12px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--brand);
+        background: var(--brand-soft);
+        border: 1px solid var(--brand-border);
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 24px;
+        letter-spacing: -0.02em;
+      }
+
+      .meta {
+        margin: 8px 0 0;
+        font-size: 13px;
+        color: var(--muted);
+      }
+
+      .toc {
+        display: flex;
+        gap: 10px;
+        margin: 20px 0 28px;
+      }
+
+      .toc a {
+        text-decoration: none;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--brand);
+        padding: 6px 14px;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        background: var(--bg);
+      }
+
+      .toc a:hover {
+        border-color: var(--brand);
+      }
+
+      section + section {
+        margin-top: 40px;
+        padding-top: 32px;
+        border-top: 1px solid var(--border);
+      }
+
+      h2 {
+        margin: 0 0 12px;
+        font-size: 20px;
+      }
+
+      h3 {
+        margin: 22px 0 8px;
+        font-size: 15px;
+        color: var(--brand);
+      }
+
+      p {
+        margin: 0 0 12px;
+        color: var(--text);
+      }
+
+      ul {
+        margin: 0 0 14px;
+        padding-left: 20px;
+      }
+
+      li {
+        margin-bottom: 8px;
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.9em;
+        padding: 2px 6px;
+        border-radius: 6px;
+        background: var(--code-bg);
+      }
+
+      .footer {
+        margin-top: 36px;
+        padding-top: 20px;
+        border-top: 1px solid var(--border);
+        font-size: 12px;
+        color: var(--muted);
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <div class="header">
+        <div>
+          <div class="brand">
+            <h1>Tabsule Privacy Policy / 隐私政策</h1>
+          </div>
+          <p class="meta">Effective Date / 生效日期: 2026-12-29</p>
+        </div>
+        <span class="badge">100% Local-First · Zero Data Collection</span>
+      </div>
+
+      <nav class="toc" aria-label="Language Jump">
+        <a href="#en">English</a>
+        <a href="#zh">简体中文</a>
+      </nav>
+
+      <section id="en" lang="en">
+        <h2>English</h2>
+        <p>
+          Tabsule ("the Extension") is a 100% local-first browser extension designed to
+          help you organize, search, and back up your browser tabs and sessions.
+        </p>
+
+        <h3>1. Data Collection &amp; Transmission</h3>
+        <ul>
+          <li><strong>We collect NO personal data.</strong></li>
+          <li><strong>We operate NO backend servers.</strong></li>
+          <li>
+            All saved tabs, tab groups, personal notes, settings, and compressed Time
+            Machine snapshots are stored <strong>exclusively on your local device</strong>
+            inside your browser's <code>IndexedDB</code>.
+          </li>
+          <li>
+            Tabsule does <strong>not</strong> transmit, sell, share, or upload your
+            browsing data, URLs, titles, or usage analytics to any third party.
+          </li>
+        </ul>
+
+        <h3>2. Local Folder Backup (Optional)</h3>
+        <ul>
+          <li>
+            If you explicitly choose to link a local directory via the browser's
+            <code>File System Access API</code>, backup files
+            (<code>tabsule-latest.json</code> and daily archives) are written directly
+            from your browser to the folder you selected on your own computer. Tabsule
+            has no access to any other files or folders.
+          </li>
+        </ul>
+
+        <h3>3. Permissions Used</h3>
+        <ul>
+          <li>
+            <code>tabs</code>: To read tab URLs and titles when you explicitly capture a
+            window and to restore tabs when requested.
+          </li>
+          <li>
+            <code>tabGroups</code>: To preserve and restore native tab group names,
+            colors, collapsed state, and order.
+          </li>
+          <li>
+            <code>contextMenus</code>: To display right-click shortcuts on the extension
+            toolbar icon.
+          </li>
+          <li>
+            <code>sidePanel</code>: To open Tabsule inside the browser's native Side
+            Panel.
+          </li>
+          <li>
+            <code>favicon</code>: To render website icons natively using the browser's
+            local <code>_favicon</code> API without saving icon images into the database.
+          </li>
+        </ul>
+
+        <h3>4. Contact</h3>
+        <p>
+          If you have any questions about this Privacy Policy, please contact the
+          developer via the support email or repository URL listed on the Microsoft Edge
+          Add-ons store page.
+        </p>
+      </section>
+
+      <section id="zh" lang="zh-CN">
+        <h2>简体中文</h2>
+        <p>
+          Tabsule（以下简称“本扩展”）是一款 100% 纯本地运行的浏览器扩展，用于整理、检索和备份你的浏览器标签页与会话。
+        </p>
+
+        <h3>1. 数据收集与传输</h3>
+        <ul>
+          <li><strong>本扩展不收集任何个人数据。</strong></li>
+          <li><strong>本扩展不运营任何后端服务器。</strong></li>
+          <li>
+            所有保存的标签页、标签组、个人备注、偏好设置及 LZ4 时光机压缩快照均<strong>仅存储在你本地设备的浏览器
+            <code>IndexedDB</code> 中</strong>。
+          </li>
+          <li>
+            本扩展<strong>不会</strong>向任何第三方传输、出售、共享或上传你的浏览记录、URL、页面标题或任何使用统计数据。
+          </li>
+        </ul>
+
+        <h3>2. 本地目录自动备份（可选）</h3>
+        <ul>
+          <li>
+            若你主动通过浏览器的 <code>File System Access API</code> 绑定本地文件夹，备份文件（<code>tabsule-latest.json</code>
+            与每日归档文件）仅由浏览器直接写入你授权的目录；本扩展无法访问其他任何文件或文件夹。
+          </li>
+        </ul>
+
+        <h3>3. 权限说明</h3>
+        <ul>
+          <li><code>tabs</code>：在你主动执行收纳或恢复时读取/打开标签页。</li>
+          <li>
+            <code>tabGroups</code>：保留并原样恢复原生标签组的名称、颜色、折叠状态与顺序。
+          </li>
+          <li><code>contextMenus</code>：在扩展图标右键菜单中提供快捷操作入口。</li>
+          <li><code>sidePanel</code>：支持在浏览器原生侧边栏中打开 Tabsule。</li>
+          <li>
+            <code>favicon</code>：直接通过浏览器本地 <code>_favicon</code> 接口显示网站图标，不向数据库存储图标图片。
+          </li>
+        </ul>
+
+        <h3>4. 联系方式</h3>
+        <p>
+          如对本隐私政策有任何疑问，请通过 Microsoft Edge Add-ons 商店详情页公布的支持邮箱或项目主页联系开发者。
+        </p>
+      </section>
+
+      <footer class="footer">
+        Tabsule — Close freely. Everything's safe.
+      </footer>
+    </main>
+  </body>
+</html>
